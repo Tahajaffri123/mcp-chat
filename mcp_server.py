@@ -26,7 +26,7 @@ def read_document(
         return ValueError(f"Document {doc_id} not found.")
     return docs[doc_id]
 
-# TODO: Write a tool to edit a doc
+# TODO: Write a tool to edit a doc 
 @mcp.tool(
     name="edit_doc_contents",
     description="Edit the document by replacing a string in the document contents with the new string."
